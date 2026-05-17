@@ -1,0 +1,7 @@
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\bin\Debug\clldongmocuatudong.exe.config
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\bin\Debug\clldongmocuatudong.exe
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\bin\Debug\clldongmocuatudong.pdb
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\obj\Debug\clldongmocuatudong.csproj.AssemblyReference.cache
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\obj\Debug\clldongmocuatudong.csproj.CoreCompileInputs.cache
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\obj\Debug\clldongmocuatudong.exe
+C:\Users\haduy\source\repos\cong_Com\clldongmocuatudong\obj\Debug\clldongmocuatudong.pdb
